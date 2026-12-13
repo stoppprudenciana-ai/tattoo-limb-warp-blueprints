@@ -1,2 +1,64 @@
-# tattoo-limb-warp-blueprints
-Cylindrical limb taper warp calculator &amp; 48 anatomical tattoo placement stencil blueprints
+# Anatomical Limb-Curve Warp & 48 Tattoo Placement Stencil Blueprints
+
+Open-source cylindrical frustum taper calculator (forearm, inner bicep, deltoid dome, sternum, calf, full sleeve) and complete calibration directory for 48 tattoo placement & subject blueprints.
+
+- **Interactive Limb Taper Calculator & Dofollow Blueprint Index**: https://stoppprudenciana-ai.github.io/tattoo-limb-warp-blueprints/
+- **Core Anatomical Guides**:
+  - [Tattoo Stencils for Men: Forearm, Chest & Full-Sleeve Sizing](https://www.tattoostencilmakerai.com/blog/tattoo-stencils-for-men)
+  - [How to Curve & Warp a Tattoo Stencil to Fit Tapered Limbs](https://www.tattoostencilmakerai.com/blog/how-to-curve-a-tattoo-stencil)
+  - [Fine Line Tattoo Stencils: 1RL–3RL Thermal Prep](https://www.tattoostencilmakerai.com/blog/fine-line-tattoo-stencils)
+  - [Pet Portrait Tattoo Stencil Guide: 1:1 Fur & Snout Geometry](https://www.tattoostencilmakerai.com/blog/pet-portrait-tattoo-stencil)
+  - [How to Make a Realism Portrait Tattoo Stencil](https://www.tattoostencilmakerai.com/blog/how-to-make-a-portrait-tattoo-stencil)
+
+## Complete 48 Subject & Anatomical Placement Blueprints
+### Flagship Studio Subjects
+- [Lion Tattoo Stencil Maker — Mane & Fur](https://www.tattoostencilmakerai.com/tattoo-stencils/lion-stencil)
+- [Wolf Tattoo Stencil Maker — Fur & Eyes](https://www.tattoostencilmakerai.com/tattoo-stencils/wolf-stencil)
+- [Eagle Tattoo Stencil Maker — Feather Lines](https://www.tattoostencilmakerai.com/tattoo-stencils/eagle-stencil)
+- [Dragon Tattoo Stencil Maker — Crisp Scales](https://www.tattoostencilmakerai.com/tattoo-stencils/dragon-stencil)
+- [Valkyrie Tattoo Stencil Maker — Armor & Face](https://www.tattoostencilmakerai.com/tattoo-stencils/valkyrie-stencil)
+- [Skull Tattoo Stencil Maker — Bone Contours](https://www.tattoostencilmakerai.com/tattoo-stencils/skull-stencil)
+- [Portrait Tattoo Stencil Maker — 1:1 Likeness](https://www.tattoostencilmakerai.com/tattoo-stencils/portrait-stencil)
+- [Rose Tattoo Stencil Maker — Crisp Petals](https://www.tattoostencilmakerai.com/tattoo-stencils/rose-stencil)
+- [Peony Tattoo Stencil Maker — Layered Petals](https://www.tattoostencilmakerai.com/tattoo-stencils/peony-stencil)
+- [Snake Tattoo Stencil Maker — Scale Geometry](https://www.tattoostencilmakerai.com/tattoo-stencils/snake-stencil)
+- [Compass Tattoo Stencil Maker — Crisp Dials](https://www.tattoostencilmakerai.com/tattoo-stencils/compass-stencil)
+- [Dagger Tattoo Stencil Maker — Blade Symmetry](https://www.tattoostencilmakerai.com/tattoo-stencils/dagger-stencil)
+- [Forearm Japanese Koi Stencil Blueprint](https://www.tattoostencilmakerai.com/tattoo-stencils/forearm-japanese-koi-stencil)
+- [Forearm Lion Portrait Stencil Maker](https://www.tattoostencilmakerai.com/tattoo-stencils/forearm-lion-portrait-stencil)
+- [Inner Forearm Rose & Dagger Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/inner-forearm-rose-dagger-stencil)
+- [Outer Forearm Wolf & Forest Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/outer-forearm-wolf-forest-stencil)
+- [Wrist Fine-Line Script Stencil Guide](https://www.tattoostencilmakerai.com/tattoo-stencils/wrist-minimalist-script-stencil)
+- [Forearm Snake & Peony Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/forearm-coiled-snake-peony-stencil)
+- [Inner Bicep Portrait Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/inner-bicep-memorial-portrait-stencil)
+- [Shoulder Polynesian Tribal Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/shoulder-cap-poly-tribal-stencil)
+- [Deltoid Spartan & Valkyrie Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/deltoid-spartan-valkyrie-stencil)
+- [Upper Arm Traditional Eagle Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/upper-arm-american-eagle-stencil)
+- [Inner Bicep Fine-Line Lotus Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/inner-bicep-fine-line-lotus-stencil)
+- [Shoulder Biomech Skull Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/shoulder-armor-biomech-skull-stencil)
+- [Full Sleeve Irezumi Dragon 2×2 Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/full-sleeve-irezumi-dragon-stencil)
+- [Half Sleeve Greek Statue Stencil Guide](https://www.tattoostencilmakerai.com/tattoo-stencils/half-sleeve-greek-statue-stencil)
+- [Full Back Phoenix Multi-Sheet Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/full-back-phoenix-multi-sheet-stencil)
+- [Leg Sleeve Samurai & Hannya Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/leg-sleeve-samurai-hannya-stencil)
+- [Full Sleeve Chicano Realism Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/full-sleeve-chicano-realism-stencil)
+- [Upper Back Angel Wings 2×1 Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/back-shoulder-angel-wings-stencil)
+- [Sternum Ornamental Mandala Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/sternum-ornamental-mandala-stencil)
+- [Spine Fine-Line Botanical 1×2 Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/spine-fine-line-botanical-stencil)
+- [Chest Owl & Pocket Watch Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/chest-owl-pocket-watch-stencil)
+- [Ribcage Cyber Sigilism Stencil Guide](https://www.tattoostencilmakerai.com/tattoo-stencils/ribcage-cyber-sigilism-stencil)
+- [Collarbone Swallow & Floral Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/collarbone-swallow-floral-stencil)
+- [Chest Roaring Tiger Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/pectoral-roaring-tiger-stencil)
+- [Dog Paw & Nose Print Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/dog-paw-nose-print-stencil)
+- [Cat Micro-Portrait Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/cat-whisker-micro-portrait-stencil)
+- [Ankle Fine-Line Butterfly Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/ankle-fine-line-butterfly-stencil)
+- [Behind-Ear Micro Floral Stencil Guide](https://www.tattoostencilmakerai.com/tattoo-stencils/behind-ear-micro-floral-stencil)
+- [Birth Flower Bouquet Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/birth-flower-bouquet-stencil)
+- [Baby Footprint Tattoo Stencil Maker](https://www.tattoostencilmakerai.com/tattoo-stencils/baby-footprint-handprint-stencil)
+- [Hand Skull & Rose Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/hand-gothic-rose-skull-stencil)
+- [Side Neck Death's-Head Moth Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/side-neck-moth-death-head-stencil)
+- [Outer Thigh Peony & Phoenix Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/outer-thigh-peony-phoenix-stencil)
+- [Calf Ship & Compass Tattoo Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/calf-nautical-ship-compass-stencil)
+- [Shin Neo-Traditional Panther Stencil](https://www.tattoostencilmakerai.com/tattoo-stencils/shin-neo-trad-panther-dagger-stencil)
+- [Knee Mandala Tattoo Stencil Blueprint](https://www.tattoostencilmakerai.com/tattoo-stencils/knee-mandala-sacred-geometry-stencil)
+
+
