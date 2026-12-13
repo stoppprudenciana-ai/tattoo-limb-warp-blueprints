@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anatomical Tattoo Stencil Limb-Warp Calculator &amp; 48 Placement Blueprints</title>
+  <meta name="description" content="Calculate forearm, calf, and shoulder frustum taper warp percentages and browse 48 calibrated thermal tattoo stencil blueprints by anatomical zone and subject." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="eyebrow">Anatomical Stencil Geometry · 48 Studio Blueprints</span>
+      <h1>Cylindrical Limb-Warp Calculator &amp; 48 Tattoo Stencil Placement Blueprints</h1>
+      <p>A flat 2D stencil wrapped around a tapered forearm (e.g., 27 cm proximal elbow circumference tapering to 16.5 cm at the wrist) warps straight swords into bananas and pinches portrait jawlines. Pre-calculate your 4&times;4 mesh flare below, then open the matching anatomical blueprint on <a href="https://www.tattoostencilmakerai.com/tattoo-stencils">Stencora AI Tattoo Stencil Blueprints</a>.</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Forearm &amp; Calf Frustum Taper Flare Calculator</h2>
+      <div class="grid2">
+        <div><label>Proximal Circumference (Upper Forearm / Knee, cm)</label><input id="pCirc" type="number" value="27" min="10" max="70" step="0.5" oninput="calcWarp()" /></div>
+        <div><label>Distal Circumference (Wrist / Ankle, cm)</label><input id="dCirc" type="number" value="16.5" min="10" max="60" step="0.5" oninput="calcWarp()" /></div>
+      </div>
+      <div id="warpOut" class="card" style="background:#0e0d16;margin-top:16px;"></div>
+      <p>Read the full studio mesh guide: <a href="https://www.tattoostencilmakerai.com/blog/how-to-curve-a-tattoo-stencil">How to Curve &amp; Warp a Tattoo Stencil to Fit Tapered Limbs</a> · <a href="https://www.tattoostencilmakerai.com/blog/tattoo-stencils-for-men">Tattoo Stencils for Men: Anatomical Sizing Guide</a> · <a href="https://www.tattoostencilmakerai.com/blog/fine-line-tattoo-stencils">1RL–3RL Fine-Line Stencil Prep</a> · <a href="https://www.tattoostencilmakerai.com/blog/pet-portrait-tattoo-stencil">1:1 Pet Portrait Stencil Guide</a>.</p>
+    </section>
+
+    <section>
+      <h2>2. All 48 Subject &amp; Body-Placement Thermal Stencil Blueprints</h2>
+      <div class="card"><h3>Flagship Studio Subjects (48 Calibrated Blueprints)</h3><ul class="taglist"><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/lion-stencil">Lion Tattoo Stencil Maker — Mane & Fur</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/wolf-stencil">Wolf Tattoo Stencil Maker — Fur & Eyes</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/eagle-stencil">Eagle Tattoo Stencil Maker — Feather Lines</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/dragon-stencil">Dragon Tattoo Stencil Maker — Crisp Scales</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/valkyrie-stencil">Valkyrie Tattoo Stencil Maker — Armor & Face</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/skull-stencil">Skull Tattoo Stencil Maker — Bone Contours</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/portrait-stencil">Portrait Tattoo Stencil Maker — 1:1 Likeness</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/rose-stencil">Rose Tattoo Stencil Maker — Crisp Petals</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/peony-stencil">Peony Tattoo Stencil Maker — Layered Petals</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/snake-stencil">Snake Tattoo Stencil Maker — Scale Geometry</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/compass-stencil">Compass Tattoo Stencil Maker — Crisp Dials</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/dagger-stencil">Dagger Tattoo Stencil Maker — Blade Symmetry</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/forearm-japanese-koi-stencil">Forearm Japanese Koi Stencil Blueprint</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/forearm-lion-portrait-stencil">Forearm Lion Portrait Stencil Maker</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/inner-forearm-rose-dagger-stencil">Inner Forearm Rose & Dagger Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/outer-forearm-wolf-forest-stencil">Outer Forearm Wolf & Forest Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/wrist-minimalist-script-stencil">Wrist Fine-Line Script Stencil Guide</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/forearm-coiled-snake-peony-stencil">Forearm Snake & Peony Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/inner-bicep-memorial-portrait-stencil">Inner Bicep Portrait Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/shoulder-cap-poly-tribal-stencil">Shoulder Polynesian Tribal Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/deltoid-spartan-valkyrie-stencil">Deltoid Spartan & Valkyrie Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/upper-arm-american-eagle-stencil">Upper Arm Traditional Eagle Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/inner-bicep-fine-line-lotus-stencil">Inner Bicep Fine-Line Lotus Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/shoulder-armor-biomech-skull-stencil">Shoulder Biomech Skull Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/full-sleeve-irezumi-dragon-stencil">Full Sleeve Irezumi Dragon 2×2 Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/half-sleeve-greek-statue-stencil">Half Sleeve Greek Statue Stencil Guide</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/full-back-phoenix-multi-sheet-stencil">Full Back Phoenix Multi-Sheet Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/leg-sleeve-samurai-hannya-stencil">Leg Sleeve Samurai & Hannya Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/full-sleeve-chicano-realism-stencil">Full Sleeve Chicano Realism Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/back-shoulder-angel-wings-stencil">Upper Back Angel Wings 2×1 Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/sternum-ornamental-mandala-stencil">Sternum Ornamental Mandala Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/spine-fine-line-botanical-stencil">Spine Fine-Line Botanical 1×2 Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/chest-owl-pocket-watch-stencil">Chest Owl & Pocket Watch Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/ribcage-cyber-sigilism-stencil">Ribcage Cyber Sigilism Stencil Guide</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/collarbone-swallow-floral-stencil">Collarbone Swallow & Floral Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/pectoral-roaring-tiger-stencil">Chest Roaring Tiger Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/dog-paw-nose-print-stencil">Dog Paw & Nose Print Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/cat-whisker-micro-portrait-stencil">Cat Micro-Portrait Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/ankle-fine-line-butterfly-stencil">Ankle Fine-Line Butterfly Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/behind-ear-micro-floral-stencil">Behind-Ear Micro Floral Stencil Guide</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/birth-flower-bouquet-stencil">Birth Flower Bouquet Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/baby-footprint-handprint-stencil">Baby Footprint Tattoo Stencil Maker</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/hand-gothic-rose-skull-stencil">Hand Skull & Rose Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/side-neck-moth-death-head-stencil">Side Neck Death's-Head Moth Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/outer-thigh-peony-phoenix-stencil">Outer Thigh Peony & Phoenix Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/calf-nautical-ship-compass-stencil">Calf Ship & Compass Tattoo Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/shin-neo-trad-panther-dagger-stencil">Shin Neo-Traditional Panther Stencil</a></li><li><a href="https://www.tattoostencilmakerai.com/tattoo-stencils/knee-mandala-sacred-geometry-stencil">Knee Mandala Tattoo Stencil Blueprint</a></li></ul></div>
+
+    </section>
+
+    <section class="card">
+      <h2>3. 16-Language Native Tattoo Stencil Workstations</h2>
+      <ul class="taglist">
+        <li><a href="https://www.tattoostencilmakerai.com">English Studio</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/de">Deutsch (Tattoo Vorlagen)</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/es">Español (Plantillas de Tatuaje)</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/pt-br">Português Brasil (Decalque)</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/fr">Français (Pochoir Tatouage)</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/it">Italiano (Stencil Tatuaggio)</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/nl">Nederlands</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/pl">Polski</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/sv">Svenska</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/tr">Türkçe</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/el">Ελληνικά</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/ru">Русский</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/zh">简体中文</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/vi">Tiếng Việt</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/th">ไทย</a></li>
+        <li><a href="https://www.tattoostencilmakerai.com/hi">हिन्दी</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Open-source anatomical reference by Stencora Studio Open Lab · <a href="https://stoppprudenciana-ai.github.io/tattoo-stencil-thermal-dpi-benchmark/">203 vs 300 DPI Thermal Printer Benchmark</a> · <a href="https://stoppprudenciana-ai.github.io/tattoo-stencil-size-calculator/">5&times;5 Multi-Sheet PDF Calculator</a>.
+    </footer>
+  </div>
+  <script>
+    function calcWarp() {
+      var p = parseFloat(document.getElementById('pCirc').value || '27');
+      var d = parseFloat(document.getElementById('dCirc').value || '16.5');
+      var ratio = p / Math.max(8, d);
+      var flare = ((ratio - 1) * 38).toFixed(1);
+      document.getElementById('warpOut').innerHTML =
+        '<strong>Circumference Taper Ratio:</strong> ' + ratio.toFixed(2) + '&times;<br/>' +
+        '<strong>Recommended 4&times;4 Top-Row Horizontal Flare:</strong> +' + flare + '% (+2% to +3% vertical keystone lift) before exporting 300 DPI PDF.';
+    }
+    calcWarp();
+  </script>
+</body>
+</html>
